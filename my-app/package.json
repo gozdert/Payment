@@ -11,7 +11,7 @@
     "react-dom": "^16.8.6",
     "react-helmet": "^5.2.1",
     "react-load-script": "0.0.6",
-    "react-scripts": "3.0.1",
+    "react-scripts": "5.0.1",
     "typekit": "^0.1.1"
   },
   "scripts": {
